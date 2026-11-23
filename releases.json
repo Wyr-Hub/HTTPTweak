@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 635,
+  "latestVersionCode": 636,
   "releases": [
     {
-      "version": "1.8.18",
-      "versionCode": 635,
+      "version": "1.8.19",
+      "versionCode": 636,
       "mandatory": true,
       "publishedAt": "2026-11-23 T10:00:00Z",
-      "downloadUrl": "https://github.com/Wyr-Hub/HTTPTweak/releases/download/v1.8.18/HTTP.Tweak.v1.8.18.apk",
+      "downloadUrl": "https://github.com/Wyr-Hub/HTTPTweak/releases/download/v1.8.19/HTTP.Tweak.v1.8.19.apk",
       "changes": []
     }
   ]
