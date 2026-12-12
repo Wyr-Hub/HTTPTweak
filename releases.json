@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 650,
+  "latestVersionCode": 652,
   "releases": [
     {
-      "version": "1.8.23",
-      "versionCode": 650,
+      "version": "1.8.24",
+      "versionCode": 652,
       "mandatory": true,
       "publishedAt": "2026-12-12 T10:00:00Z",
       "downloadUrl": "https://github.com/Wyr-Hub/HTTPTweak/releases/latest/download/HTTP.Tweak.apk",
